@@ -1,0 +1,16 @@
+# Конфигурация 
+config.php
+
+# Логи и временные файлы
+*.log
+.env
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Кеш
+cache/
+tmp/
